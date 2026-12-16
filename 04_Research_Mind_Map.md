@@ -1,6 +1,6 @@
 # Research Mind Map
 
-Mind map berikut menunjukkan alur penelitian yang direncanakan. Ini bukan laporan bahwa eksperimen sudah dilakukan.
+Mind map berikut menunjukkan alur penelitian yang direncanakan.
 
 ```mermaid
 flowchart TD
