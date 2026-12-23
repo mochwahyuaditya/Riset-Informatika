@@ -1,0 +1,9 @@
+## Dataset yang Telah Digunakan untuk Riset Kecil
+
+Dataset yang dikumpulkan berupa citra roti segar (`fresh`) dan roti berjamur (`moldy`) dari dua sumber publik, dengan total 236 citra awal (233 citra bersih setelah audit dan penghapusan duplikat visual, serta 208 citra yang digunakan dalam pembagian latih/validasi/uji berbasis kelompok foto sumber).
+
+1. **Moldy & Fresh Bread Dataset (Version 3) — Roboflow Universe** (173 citra: 86 `fresh`, 87 `moldy`, lisensi CC BY 4.0)  
+   https://universe.roboflow.com/dataset-roti-tawar/moldy-fresh-bread/dataset/3
+
+2. **Moldy Bread Image Dataset — Kaggle** (63 citra `moldy` awal; 60 citra bersih setelah karantina 3 duplikat visual)  
+   https://www.kaggle.com/datasets/teranekerimova/moldy-bread-image-dataset
